@@ -10,5 +10,6 @@ connect_args = {"check_same_thread": False} if url.startswith("sqlite") else {}
 engine = create_engine(url, connect_args=connect_args, pool_pre_ping=True)
 SessionLocal = sessionmaker(bind=engine, expire_on_commit=False)
 
+
 class Base(DeclarativeBase):
     pass
